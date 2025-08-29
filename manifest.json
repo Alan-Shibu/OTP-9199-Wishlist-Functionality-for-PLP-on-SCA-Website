@@ -1,0 +1,105 @@
+{
+    "name": "WishlistCreation",
+    "fantasyName": "Wishlist Creation",
+    "vendor": "JJ",
+    "type": "extension",
+    "target": "SCA,SCS",
+    "target_version": {
+        "SCA": ">=25.1.0",
+        "SCS": ">=25.1.0"
+    },
+    "version": "1.0.0",
+    "description": "This customization is for adding wishlist functionality to PLP.",
+    "assets": {
+        "img": {
+            "files": []
+        },
+        "fonts": {
+            "files": []
+        },
+        "services": {
+            "files": [
+                "services/WishlistCreation.Service.ss"
+            ]
+        }
+    },
+    "configuration": {
+        "files": [
+            "Modules/WishlistCreation/Configuration/WishlistCreation.json"
+        ]
+    },
+    "templates": {
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/WishlistCreation/Templates/jj_wishlistcreation_wishlistcreation.tpl"
+                ]
+            },
+            "myaccount": {
+                "files": [
+                    "Modules/WishlistCreation/Templates/jj_wishlistcreation_wishlistcreation.tpl"
+                ]
+            },
+            "checkout": {
+                "files": [
+                    "Modules/WishlistCreation/Templates/jj_wishlistcreation_wishlistcreation.tpl"
+                ]
+            }
+        }
+    },
+    "sass": {
+        "entry_points": {
+            "shopping": "Modules/WishlistCreation/Sass/_wishlistcreation-wishlistcreation.scss",
+            "myaccount": "Modules/WishlistCreation/Sass/_wishlistcreation-wishlistcreation.scss",
+            "checkout": "Modules/WishlistCreation/Sass/_wishlistcreation-wishlistcreation.scss"
+        },
+        "files": [
+            "Modules/WishlistCreation/Sass/_wishlistcreation-wishlistcreation.scss"
+        ]
+    },
+    "javascript": {
+        "entry_points": {
+            "shopping": "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.js",
+            "myaccount": "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.js",
+            "checkout": "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.js"
+        },
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.js",
+                    "Modules/WishlistCreation/JavaScript/WishlistCreation.View.js",
+                    "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.Model.js",
+                    "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.SS2Model.js"
+                ]
+            },
+            "myaccount": {
+                "files": [
+                    "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.js",
+                    "Modules/WishlistCreation/JavaScript/WishlistCreation.View.js",
+                    "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.Model.js",
+                    "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.SS2Model.js"
+                ]
+            },
+            "checkout": {
+                "files": [
+                    "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.js",
+                    "Modules/WishlistCreation/JavaScript/WishlistCreation.View.js",
+                    "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.Model.js",
+                    "Modules/WishlistCreation/JavaScript/JJ.WishlistCreation.WishlistCreation.SS2Model.js"
+                ]
+            }
+        }
+    },
+    "ssp-libraries": {
+        "entry_point": "Modules/WishlistCreation/SuiteScript/JJ.WishlistCreation.WishlistCreation.js",
+        "files": [
+            "Modules/WishlistCreation/SuiteScript/JJ.WishlistCreation.WishlistCreation.js",
+            "Modules/WishlistCreation/SuiteScript/WishlistCreation.ServiceController.js"
+        ]
+    },
+    "suitescript2": {
+        "files": [
+            "Modules/WishlistCreation/SuiteScript2/WishlistCreation.Service.ss"
+        ]
+    }
+}

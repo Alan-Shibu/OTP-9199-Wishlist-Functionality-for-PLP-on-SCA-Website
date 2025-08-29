@@ -1,0 +1,13 @@
+{
+    "type": "object",
+    "properties": { 
+        "WishlistCreation.config": {
+            "group": "extensions",
+            "subtab": "WishlistCreation_subtab",
+            "type": "string",
+            "title": "WishlistCreation_Title",
+            "description": "Config description example",
+            "default": "Default config example"
+        }
+    }
+}
